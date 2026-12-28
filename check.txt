@@ -1,1 +1,1 @@
-static check file, version 2
+static check file, version 1
